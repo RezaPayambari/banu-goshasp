@@ -1,0 +1,7 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "",
+  "Category": "Games",
+  "Description": "A third-person action-adventure prototype inspired by the Banu Goshasp Nameh.",
+  "Modules": [{"Name": "BanuGoshasp", "Type": "Runtime", "LoadingPhase": "Default"}]
+}
