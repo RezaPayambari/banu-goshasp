@@ -38,3 +38,7 @@ The uploaded *Banu Goshasp Nameh* PDF is the primary narrative reference. Every 
 - **Original:** newly invented material, including the playable infancy/childhood prologue
 
 Do not present invented scenes, dialogue or chronology as quotations or facts from the poem.
+
+## Unreal Editor blockout
+
+The first training-courtyard blockout can be generated inside Unreal Editor with the Python script in [Scripts/Editor](Scripts/Editor/README.md). Follow the [Training Courtyard Setup](Documentation/TrainingCourtyardSetup.md) guide. The script creates the level locally in Unreal; GitHub stores the script, not the generated Unreal map asset.
